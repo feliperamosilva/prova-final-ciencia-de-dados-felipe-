@@ -1,20 +1,3 @@
-"""
-Prova de Exame Final - Ciência de Dados
-Borracharia Via Rápida
-
-Script completo para:
-1. Diagnóstico dos dados;
-2. Limpeza e preparação;
-3. Estatística descritiva e teste de hipótese;
-4. Classificação, diagnóstico e ajuste do modelo.
-
-Execute com:
-    python prova_ciencia_dados.py
-
-Dependências:
-    pip install pandas numpy scipy scikit-learn
-"""
-
 import numpy as np
 import pandas as pd
 from scipy import stats
